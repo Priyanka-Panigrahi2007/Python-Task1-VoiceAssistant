@@ -1,0 +1,6 @@
+pyttsx3
+SpeechRecognition
+PyAudio
+wikipedia
+pywhatkit
+groq
